@@ -60,5 +60,5 @@ python main.py
 
 ---
 
-**Keywords:** `ace music flash`, `hindi ai song`, `ace step 1.5`, `ace music v1`, `ace music studio`, `ai song generator`, `ai music generator`, `ace music v1 flash`, `ace music ai`, `ace music vs suno`, `free suno alternative`, `local ai music`, `ace studio ai`, `open source music`, `suno ai alternative`, `ai music production`, `self hosted music`, `local music model`, `ace music tutorial`, `ace music install`, `ace music setup`, `ace music review`, `free ai music generator`, `local ai music generator`, `ai song generator free`
+**Keywords:** `ace music flash`, `hindi ai song`, `ace step 1.5`, `ace music v1`, `ace music studio`, `ai song generator`, `ai music generator`, `ace music v1 flash`, `ace music ai`, `ace music vs suno`, `free suno alternative`, `local ai music`, `ace studio ai`, `open source music`, `suno ai alternative`, `local music model`, `ace music tutorial`, `ace music install`, `ace music review`, `free ai music generator`, `ai music generator free`, `best ai music generator`, `ai music production`, `open source ai music`, `ai music maker`
 
